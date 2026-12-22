@@ -1,0 +1,17 @@
+{
+  "option.handSize.6": {
+    "src": "/options/hand-size-6.webp",
+    "width": 800,
+    "height": 296
+  },
+  "option.handSize.7": {
+    "src": "/options/hand-size-7.webp",
+    "width": 800,
+    "height": 296
+  },
+  "option.handSize.0": {
+    "src": "/options/hand-size-free.webp",
+    "width": 800,
+    "height": 296
+  }
+}
